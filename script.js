@@ -1,3 +1,5 @@
+
+
 fetch('https://fakestoreapi.com/products')
   .then(response => response.json())
   .then(data => { 
@@ -23,23 +25,27 @@ function afficherproduits(tableaudeproduits){
     let prix = produit.price
     let image = produit.image
     let category = produit.category
+    let btn = produit.btn
     console.log(produit.title)
     console.log(produit.price)
     console.log(produit.image)
+    
     
     document.getElementById("section2").innerHTML +=
 
 
     
-    ` <div class="carte flex space-between">
+    ` <div class="carte  flex space-between">
         
-        <img src="${image}" class="image">
-        <h2> ${titre}</h2>
-        <p> ${prix} </p>
+        <img src="${image}" class="image ">
+        <div>
+        <h2 class="font-size"> ${titre}</h2>
+        <p class="flex"> ${prix} </p>
         <p>${produit.category}</p>
         
-    </div>
-  `
+        
+     </div>
+    `
     
     
     
